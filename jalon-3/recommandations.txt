@@ -1,0 +1,12 @@
+# Les valeurs conseillees. Longueurs en cm, angles en degres.
+# Source : INRS, « Travail sur ecran, prevention des risques »,
+# https://www.inrs.fr/risques/travail-ecran/prevention-risques.html (page lue le 27/12/2026)
+
+distance_min             50    # « generalement de 50 cm a 70 cm » entre l'oeil et l'ecran
+distance_max             70
+distance_fenetre_min    150    # ecran « perpendiculairement et a plus de 150 cm des fenetres »
+
+# L'INRS place le haut de l'ecran au niveau des yeux et l'ecran perpendiculaire a la fenetre,
+# sans donner de marge. Les deux marges suivantes sont un choix de l'equipe (voir DECISIONS.md).
+tolerance_haut_ecran      5
+tolerance_angle_fenetre  30

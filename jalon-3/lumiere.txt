@@ -1,0 +1,4 @@
+# La lumiere du jour. La fenetre s'ouvre a peu pres vers l'est (dit sur place le 26/12/2026).
+heure         9       # heure solaire au demarrage
+latitude      4       # degres nord, ordre de grandeur pour le sud du Cameroun : a preciser
+declinaison -23.4     # degres : la position du soleil a la fin decembre
