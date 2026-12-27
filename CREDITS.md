@@ -25,15 +25,3 @@ NGHEMKAM BRICE BAUDOUIN et TOUNGSI KOUNTCHOU VIVIEN KEVIN.
 | Mesures de la pièce et du bureau, le 26/12/2026, avec l'aide d'un camarade d'une autre équipe | fait |
 | Photos de la pièce | fait |
 
-À compléter seulement une fois le travail fait, avec le nom, la date et le numéro du commit :
-
-| Travail | Qui | Date | Commit |
-|---|---|---|---|
-| Construction et tests du programme sur nos PC | à compléter | | |
-| Temps d'image mesurés sur nos PC | à compléter | | |
-| Tailles des objets mesurées au mètre | à compléter | | |
-| Modifications du code (dire lesquelles) | à compléter | | |
-| Essai avec la secrétaire | à compléter | | |
-| Journaux | à compléter | | |
-| Rapport : performances, essai, bilan de chacun | à compléter | | |
-| Vidéo | à compléter | | |
