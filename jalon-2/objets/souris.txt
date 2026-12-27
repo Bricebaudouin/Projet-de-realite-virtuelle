@@ -1,0 +1,5 @@
+# La souris. Taille estimee sur les photos : a mesurer.
+nom souris
+sur bureau
+place 12 10
+boite 0    0    0    6    3    10     0.10 0.10 0.11

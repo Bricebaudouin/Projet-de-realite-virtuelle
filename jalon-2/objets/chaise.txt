@@ -1,0 +1,11 @@
+# La chaise : assise a 35 cm du sol (mesure du 26/12/2026).
+# Largeur, profondeur et dossier estimes sur les photos : a mesurer.
+nom chaise
+meuble
+place -65 -97
+boite 0    32   0    44   3    42     0.42 0.34 0.20
+boite 0    35   20   44   42   3      0.42 0.34 0.20
+pied  -20  0    -18  3    32   3      0.12 0.17 0.15
+pied  20   0    -18  3    32   3      0.12 0.17 0.15
+pied  -20  0    18   3    32   3      0.12 0.17 0.15
+pied  20   0    18   3    32   3      0.12 0.17 0.15

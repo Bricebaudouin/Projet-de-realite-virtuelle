@@ -1,0 +1,11 @@
+# Le bureau, mesure le 26/12/2026 : 130 x 50 cm, dessus a 70 cm du sol, contre le mur, a 130 cm du mur gauche.
+# L'epaisseur du plateau (3 cm) et les tiroirs sont estimes sur les photos : a mesurer.
+nom bureau
+meuble
+place -55 -150            # centre au sol, en cm depuis le centre de la piece (x, z)
+dessus 70
+#     x    bas  z    larg haut prof   rouge vert bleu
+boite 0    67   0    130  3    50     0.80 0.42 0.16
+pied  -62  0    0    4    67   46     0.16 0.15 0.15
+pied  62   0    0    4    67   46     0.16 0.15 0.15
+boite 40   37   0    38   30   44     0.62 0.28 0.10

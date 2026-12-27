@@ -1,0 +1,7 @@
+# Le cahier rouge et bleu, a gauche de l'ordinateur. Taille estimee sur les photos : a mesurer.
+nom cahier
+sur bureau
+place -45 5
+rotation 12
+boite 0    0    0    17   1    22     0.85 0.22 0.16
+boite 0    1    -2   12   0.3  12     0.22 0.35 0.85

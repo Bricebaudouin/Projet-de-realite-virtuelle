@@ -1,0 +1,10 @@
+# L'ordinateur portable : ecran de 30 x 20 cm (mesure du 26/12/2026), haut de l'ecran a 90 cm du sol.
+# L'ecran est represente droit ; le clavier et la place sur le bureau sont estimes sur les photos.
+# Le pied est une cale : elle apparait sous l'ordinateur quand on monte l'ecran.
+nom ordinateur
+sur bureau
+place -10 0               # par rapport au centre du bureau
+pied  0    0    3.5  30   0    20     0.25 0.25 0.27
+boite 0    0    4    30   1.5  19     0.60 0.61 0.64
+boite 0    0    -6.5 30   20   1      0.15 0.15 0.17
+boite 0    1.5  -5.9 28   17.5 0.2    0.75 0.86 0.98

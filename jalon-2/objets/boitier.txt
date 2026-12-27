@@ -1,0 +1,6 @@
+# Le boitier noir avec un livre pose dessus, a droite du bureau. Tailles estimees : a mesurer.
+nom boitier
+sur bureau
+place 42 -12
+boite 0    0    0    16   15   16     0.08 0.08 0.09
+boite 0    15   0    20   3    15     0.90 0.89 0.84

@@ -1,0 +1,5 @@
+# L'enceinte noire, a droite de l'ordinateur. Taille estimee sur les photos : a mesurer.
+nom enceinte
+sur bureau
+place 18 -10
+boite 0    0    0    8    16   8      0.09 0.09 0.10

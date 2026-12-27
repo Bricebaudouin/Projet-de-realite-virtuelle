@@ -1,0 +1,8 @@
+# Les objets charges au demarrage, un fichier par ligne.
+jalon-2/objets/bureau.txt
+jalon-2/objets/chaise.txt
+jalon-2/objets/ordinateur.txt
+jalon-2/objets/souris.txt
+jalon-2/objets/cahier.txt
+jalon-2/objets/enceinte.txt
+jalon-2/objets/boitier.txt
