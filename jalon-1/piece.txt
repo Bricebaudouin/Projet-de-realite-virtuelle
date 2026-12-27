@@ -1,0 +1,18 @@
+# Le bureau mesure le 26/12/2026. Une cote par ligne, en centimetres.
+# Pour corriger une cote : changer le nombre ici et relancer, sans recompiler.
+# Les murs sont nommes comme les voit la personne assise face a l'ecran.
+
+piece_largeur      500   # mur de l'ecran et mur de la fenetre
+piece_profondeur   350   # les deux murs de cote
+piece_hauteur      250   # du sol au plafond
+
+porte_largeur       90   # porte grise vitree, sur le mur de l'ecran, a gauche du bureau
+porte_hauteur      190
+porte_coin          40   # du coin gauche au bord de la porte (40 + 90 = 130 : le bureau commence la)
+
+fenetre_largeur     70   # sur le mur de derriere
+fenetre_hauteur     80
+fenetre_bas        100   # du sol au bas de la fenetre
+fenetre_coin        40   # du coin de droite, quand on regarde la fenetre
+
+yeux_hauteur       120   # yeux de la personne assise

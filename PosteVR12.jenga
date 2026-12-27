@@ -1,0 +1,13 @@
+# Le projet VR-12 se construit avec le seul kit R3D (version 1.1.0), pose dans Kits/R3D.
+from Jenga import *
+
+with workspace("PosteVR12", location="."):
+    configurations(["Debug", "Release"])
+    loadkit("R3D")
+    with project("Poste"):
+        consoleapp()
+        language("C++")
+        cppdialect("C++17")
+        location(".")
+        files(["src/**.cpp"])
+        user3d()
